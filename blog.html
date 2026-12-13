@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="./style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <section class="heade-blog">
+      <nav>
+        <a href="index.html"><img src="imges/logo.png" alt="" /></a>
+        <div class="nav-links" id="navlinks">
+          <i class="fa fa-times" onclick="hideMenu()"></i>
+          <ul>
+            <li><a href="./index.html">home</a></li>
+            <li><a href="">about</a></li>
+            <li><a href="">course</a></li>
+            <li><a href="./blog.html">blog</a></li>
+            <li><a href="./contact.html">contact</a></li>
+          </ul>
+        </div>
+        <i class="fa fa-bars" onclick="showMenu()"></i>
+      </nav>
+      <div class="text-box-blog">
+        <h1>Our Certificate & Online Programs For 202</h1>
+      </div>
+    </section>
+    <section class="blog-content">
+      <div class="row">
+        <div class="blog-left">
+          <img src="imges/certificate.jpg" alt="" />
+          <h2>Our Certificate & Online Programs For 202</h2>
+          <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Cum autem
+            consequatur corrupti tempora ut eligendi laborum ullam, quidem quia
+            atque.
+          </p>
+          <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Cum autem
+            consequatur corrupti tempora ut eligendi laborum ullam, quidem quia
+            atque.
+          </p>
+          <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Cum autem
+            consequatur corrupti tempora ut eligendi laborum ullam, quidem quia
+            atque.
+          </p>
+          <div class="comment-box">
+            <h3>leave a comment</h3>
+            <form action="" class="comment-form">
+              <input type="text" placeholder="enter name">
+              <input type="email" placeholder="enter name">
+              <textarea name="" id="" placeholder="youe comment" rows="5"></textarea>
+              <button type="submit" class="hero-btn ">post comment</button>
+            </form>
+          </div>
+         
+        </div>
+        <div class="blog-right">
+          <h3>post categories</h3>
+          <div>
+            <span>business anylyties</span>
+            <span>21</span>
+          </div>
+          <div>
+            <span>business anylyties</span>
+            <span>21</span>
+          </div>
+          <div>
+            <span>business anylyties</span>
+            <span>21</span>
+          </div>
+          <div>
+            <span>business anylyties</span>
+            <span>21</span>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="footer">
+      <h4>ABOUT us</h4>
+      <p>
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Quaerat,
+        ratione
+      </p>
+      <div class="icons">
+        <i class="fab fa-facebook"></i>
+        <i class="fab fa-twitter"></i>
+        <i class="fab fa-instagram"></i>
+        <i class="fab fa-linkedin"></i>
+      </div>
+      <p>Made with<i class="fas fa-heart"></i>Easy tutarials</p>
+    </section>
+    <!-- javascript fpr toggle menu  -->
+    <script>
+      var navlinks = document.getElementById("navlinks");
+      function showMenu() {
+        navlinks.style.right = "0";
+      }
+      function hideMenu() {
+        navlinks.style.right = "-200px";
+      }
+    </script>
+  </body>
+</html>

@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="./style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <section class="header-contact">
+      <nav>
+        <a href="index.html"><img src="imges/logo.png" alt="" /></a>
+        <div class="nav-links" id="navlinks">
+          <i class="fa fa-times" onclick="hideMenu()"></i>
+          <ul>
+            <li><a href="./index.html">home</a></li>
+            <li><a href="./blog.html">about</a></li>
+            <li><a href="">course</a></li>
+            <li><a href="./blog.html">blog</a></li>
+            <li><a href="./contact.html">contact</a></li>
+          </ul>
+        </div>
+        <i class="fa fa-bars" onclick="showMenu()"></i>
+      </nav>
+      <div class="text-box-contact"><h1>contact us</h1></div>
+    </section>
+    <section class="location">
+      <iframe
+        src="https://balad.ir/embed?p=2i0rERVoxbQVIF"
+        frameborder="0"
+        style="border: 0; width: 600; height: 450"
+        allowfullscreen=""
+        aria-hidden="false"
+        tabindex="0"
+        loading="lazy"
+      ></iframe>
+    </section>
+    <section class="contact-us">
+      <div class="row">
+        <div class="contact-col">
+          <div>
+            <i class="fa fa-home"></i>
+            <span
+              ><h5>xyz road,ABC bulding</h5>
+              <p>Lorem ipsum dolor sit.</p>
+            </span>
+          </div>
+          <div>
+            <i class="fa fa-phone"></i>
+            <span
+              ><h5>xyz road,ABC bulding</h5>
+              <p>Lorem ipsum dolor sit.</p>
+            </span>
+          </div>
+          <div>
+            <i class="fa fa-envelope-o"></i>
+            <span
+              ><h5>xyz road,ABC bulding</h5>
+              <p>Lorem ipsum dolor sit.</p>
+            </span>
+          </div>
+        </div>
+        <div class="contact-col">
+          <form
+            action="
+            "
+          >
+            <input type="text" placeholder="enter your name" required />
+            <input type="text" placeholder="enter your name" required />
+            <input type="text" placeholder="enter your name" required />
+            <textarea name="" id="" rows="8"></textarea>
+            <button type="submit" class="hero-btn">send message</button>
+          </form>
+        </div>
+      </div>
+    </section>
+    <!-- footer  -->
+    <section class="footer">
+      <h4>ABOUT us</h4>
+      <p>
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Quaerat,
+        ratione
+      </p>
+      <div class="icons">
+        <i class="fab fa-facebook"></i>
+        <i class="fab fa-twitter"></i>
+        <i class="fab fa-instagram"></i>
+        <i class="fab fa-linkedin"></i>
+      </div>
+      <p>Made with<i class="fas fa-heart"></i>Easy tutarials</p>
+    </section>
+    <!-- javascript fpr toggle menu  -->
+    <script>
+      var navlinks = document.getElementById("navlinks");
+      function showMenu() {
+        navlinks.style.right = "0";
+      }
+      function hideMenu() {
+        navlinks.style.right = "-200px";
+      }
+    </script>
+  </body>
+</html>
